@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mod1:block/custom_block"
+    }
+  }
+}
